@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Nour-Eddine AIT-ABDALLAH">NR AIT-ABDALLAH</h1>
+
+          <p class="title">Administrateur BDD & Professeur</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Afficher les contacts</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">E-mail</p>
+
+              <a href="mailto:nr.aitabdallah@gmail.com" class="contact-link">nr.aitabdallah@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Téléphone</p>
+
+              <a href="tel:+212672558882" class="contact-link">+212 6 72 55 88 82</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Localisation</p>
+
+              <address>EST - Guelmim, Maroc</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link  active" data-nav-link>À propos</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Résumé</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Cours et TP/TD</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfolio</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Blog</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contact</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about  active" data-page="à propos">
+
+        <header>
+          <h2 class="h2 article-title">À propos de moi</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Je suis Administrateur de Bases de Données passionné par les systèmes d'information et l'intelligence artificielle.
+            Actuellement Professeur Vacataire en EST Guelmim, j'enseigne les fondamentaux de la programmation Python,
+            les algorithmiques avancées, l'Intelligence Artificielle et les systèmes embarqués.
+          </p>
+
+          <p>
+            Avec une expertise dans la gestion des données, l'optimisation des performances et l'architecture des systèmes,
+            je partage mes connaissances avec les étudiants pour former la prochaine génération d'ingénieurs informatiques.
+            Mon approche combine théorie rigoureuse et applications pratiques pour une compréhension approfondie.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Domaines d'expertise</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg
+                " alt="icône base de données" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Administration BDD</h4>
+
+                <p class="service-item-text">
+                  Gestion, optimisation et sécurité des bases de données relationnelles et NoSQL.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="icône programmation" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Programmation Python</h4>
+
+                <p class="service-item-text">
+                  Enseignement avancé de Python avec applications en ML et Data Science.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="icône IA" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Intelligence Artificielle</h4>
+
+                <p class="service-item-text">
+                  ML, Deep Learning et applications pratiques de l'IA en informatique.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="icône systèmes embarqués" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">Systèmes Embarqués</h4>
+
+                <p class="service-item-text">
+                  Programmation microcontrôleurs et développement d'applications embarquées - Arduino.
+                </p>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+
+
+
+
+
+
+      </article>
+
+
+
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="résumé">
+
+        <header>
+          <h2 class="h2 article-title">Résumé</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Éducation</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Licence en Informatique</h4>
+
+              <span>2015 — 2018</span>
+
+              <p class="timeline-text">
+                Formation fondamentale en informatique avec spécialisation en gestion de bases de données et systèmes d'information.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Master en Administration et Sécurité BDD</h4>
+
+              <span>2018 — 2020</span>
+
+              <p class="timeline-text">
+                Maîtrise approfondie de l'administration des bases de données, sécurité et performance.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Certifications Professionnelles</h4>
+
+              <span>2020 — 2024</span>
+
+              <p class="timeline-text">
+                Certifications en SQL Server, PostgreSQL, MongoDB et Intelligence Artificielle.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Expérience</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Administrateur Base de Données</h4>
+
+              <span>2020 — Présent</span>
+
+              <p class="timeline-text">
+                Gestion complète des bases de données, optimisation des performances, sécurité et maintenance
+                de systèmes critiques.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Professeur Vacataire en EST Guelmim</h4>
+
+              <span>2022 — Présent</span>
+
+              <p class="timeline-text">
+                Enseignement de Python, Intelligence Artificielle, Algorithmiques et Systèmes Embarqués
+                aux étudiants en informatique.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Ingénieur Informatique Senior</h4>
+
+              <span>2018 — 2020</span>
+
+              <p class="timeline-text">
+                Développement d'applications critiques, architecture de systèmes et gestion de projet.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Mes compétences</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Administration BDD (SQL, NoSQL)</h5>
+                <data value="95">95%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 95%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Programmation Python</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Intelligence Artificielle & ML</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Systèmes Embarqués & IoT</h5>
+                <data value="75">75%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 75%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Linux & Administration Système</h5>
+                <data value="85">85%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 85%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Architecture Microservices</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #COURSES
+      -->
+
+      <article class="courses" data-page="cours et tp/td">
+
+        <header>
+          <h2 class="h2 article-title">Cours et TP/TD</h2>
+        </header>
+
+        <section class="courses-section">
+
+          <h3 class="h3 courses-title">Cours</h3>
+
+          <ul class="courses-list">
+
+            <li class="courses-item">
+
+              <div class="courses-content">
+                <h4 class="h4 courses-item-title">Intelligence Artificielle</h4>
+                <p class="courses-meta">ML, Deep Learning, Réseaux Neuronaux</p>
+                <p class="courses-text">
+                  Concepts fondamentaux de l'IA, algorithmes d'apprentissage automatique, programmation avec TensorFlow et PyTorch,
+                  applications pratiques du Deep Learning.
+                </p>
+                <a href="./resources/cours/IA_Fundamentals.pdf" class="btn-download" download>📥 Télécharger le cours</a>
+              </div>
+
+            </li>
+
+            <li class="courses-item">
+
+              <div class="courses-content">
+                <h4 class="h4 courses-item-title">Programmation Python Avancée</h4>
+                <p class="courses-meta">OOP, Décorateurs, Async/Await</p>
+                <p class="courses-text">
+                  Maîtrise complète de Python, programmation orientée objet, gestion des modules, optimisation de performance,
+                  programmation asynchrone et best practices industrielles.
+                </p>
+                <a href="./resources/cours/Python_Advanced.pdf" class="btn-download" download>📥 Télécharger le cours</a>
+              </div>
+
+            </li>
+
+            <li class="courses-item">
+
+              <div class="courses-content">
+                <h4 class="h4 courses-item-title">Algorithmiques et Structures de Données</h4>
+                <p class="courses-meta">Complexité, Graphes, Tri/Recherche</p>
+                <p class="courses-text">
+                  Conception et analyse d'algorithmes, structures de données avancées, théorie de la complexité,
+                  applications en résolution de problèmes complexes.
+                </p>
+                <a href="./resources/cours/Algorithmics.pdf" class="btn-download" download>📥 Télécharger le cours</a>
+              </div>
+
+            </li>
+
+            <li class="courses-item">
+
+              <div class="courses-content">
+                <h4 class="h4 courses-item-title">Systèmes Embarqués et IoT</h4>
+                <p class="courses-meta">Arduino, ESP32, Microcontrôleurs</p>
+                <p class="courses-text">
+                  Programmation de microcontrôleurs, protocoles de communication (I2C, SPI, UART), capteurs et actuateurs,
+                  développement d'applications IoT connectées.
+                </p>
+                <a href="./resources/cours/EmbeddedSystems.pdf" class="btn-download" download>📥 Télécharger le cours</a>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+        <section class="tp-td-section">
+
+          <h3 class="h3 tp-title">Travaux Pratiques (TP) et Travaux Dirigés (TD)</h3>
+
+          <ul class="tp-list">
+
+            <li class="tp-item">
+
+              <div class="tp-content">
+                <h4 class="h4 tp-item-title">TP 1: Classification d'Images avec CNN</h4>
+                <p class="tp-meta">Semaine 3-4 | Intelligence Artificielle</p>
+                <p class="tp-text">
+                  Mise en pratique des réseaux de neurones convolutifs sur le dataset MNIST, implémentation avec TensorFlow.
+                </p>
+                <div class="tp-files">
+                  <a href="./resources/tp_code/README_TP1.md" class="file-link" download>📄 Énoncé</a>
+                  <a href="./resources/tp_code/TP1_CNN_ImageClassification.py" class="file-link" download>💻 Code</a>
+                  <a href="./resources/tp_code/TP1_CNN_ImageClassification.py" class="file-link" download>✅ Solution</a>
+                </div>
+              </div>
+
+            </li>
+
+            <li class="tp-item">
+
+              <div class="tp-content">
+                <h4 class="h4 tp-item-title">TP 2: Programmation OOP Python</h4>
+                <p class="tp-meta">Semaine 1-2 | Python</p>
+                <p class="tp-text">
+                  Création d'une application bancaire utilisant les principes OOP, héritage, polymorphisme et encapsulation.
+                </p>
+                <div class="tp-files">
+                  <a href="./resources/tp_code/TP2_OOP_BankingApp.py" class="file-link" download>📄 Énoncé</a>
+                  <a href="./resources/tp_code/TP2_OOP_BankingApp.py" class="file-link" download>💻 Fichiers</a>
+                  <a href="./resources/tp_code/TP2_OOP_BankingApp.py" class="file-link" download>✅ Correction</a>
+                </div>
+              </div>
+
+            </li>
+
+            <li class="tp-item">
+
+              <div class="tp-content">
+                <h4 class="h4 tp-item-title">TD: Complexité et Optimisation</h4>
+                <p class="tp-meta">Semaine 2 | Algorithmiques</p>
+                <p class="tp-text">
+                  Exercices dirigés sur l'analyse de complexité, implémenter des algorithmes de tri optimisés et comparer leurs performances.
+                </p>
+                <div class="tp-files">
+                  <a href="./resources/tp_code/TP3_Algorithmics_Sorting.py" class="file-link" download>📄 Énoncés</a>
+                  <a href="./resources/tp_code/TP3_Algorithmics_Sorting.py" class="file-link" download>💻 Template</a>
+                  <a href="./resources/tp_code/TP3_Algorithmics_Sorting.py" class="file-link" download>✅ Corrigés</a>
+                </div>
+              </div>
+
+            </li>
+
+            <li class="tp-item">
+
+              <div class="tp-content">
+                <h4 class="h4 tp-item-title">TP 3: Programmation Arduino - Système de Surveillance</h4>
+                <p class="tp-meta">Semaine 5-6 | Systèmes Embarqués</p>
+                <p class="tp-text">
+                  Développement d'un système IoT avec capteurs de température, humidité et envoi de données vers le cloud.
+                </p>
+                <div class="tp-files">
+                  <a href="./resources/tp_code/TP4_Arduino_IoTMonitoring.ino" class="file-link" download>📄 Spécifications</a>
+                  <a href="./resources/tp_code/TP4_Arduino_IoTMonitoring.ino" class="file-link" download>💻 Code</a>
+                  <a href="./resources/tp_code/TP4_Arduino_IoTMonitoring.ino" class="file-link" download>📊 Schéma</a>
+                </div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfolio">
+
+        <header>
+          <h2 class="h2 article-title">Portfolio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button class="active" data-filter-btn>Tous</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Design web</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Applications</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Développement web</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Sélectionner une catégorie</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+            <ul class="select-list">
+
+              <li class="select-item">
+                <button data-select-item>Tous</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Design web</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Applications</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Développement web</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Finance</h3>
+
+                <p class="project-category">Développement web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Orizon</h3>
+
+                <p class="project-category">Développement web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web design">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Fundo</h3>
+
+                <p class="project-category">Design web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="applications">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Brawlhalla</h3>
+
+                <p class="project-category">Applications</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web design">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">DSM.</h3>
+
+                <p class="project-category">Design web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web design">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">MetaSpark</h3>
+
+                <p class="project-category">Design web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Résumé</h3>
+
+                <p class="project-category">Développement web</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="applications">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Gestionnaire de tâches</h3>
+
+                <p class="project-category">Applications</p>
+
+              </a>
+            </li>
+
+            <li class="project-item  active" data-filter-item data-category="web development">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Arrival</h3>
+
+                <p class="project-category">Développement web</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 février 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Conférences de design en 2022</h3>
+
+                  <p class="blog-text">
+                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 février 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Les meilleures polices pour chaque designer</h3>
+
+                  <p class="blog-text">
+                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 février 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Digest design #80</h3>
+
+                  <p class="blog-text">
+                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 février 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Interactions UI de la semaine</h3>
+
+                  <p class="blog-text">
+                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 février 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">L'art oublié de l'espacement</h3>
+
+                  <p class="blog-text">
+                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 février 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Digest design #79</h3>
+
+                  <p class="blog-text">
+                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contact">
+
+        <header>
+          <h2 class="h2 article-title">Contact</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
+              width="400" height="300" loading="lazy"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Formulaire de contact</h3>
+
+          <form action="#" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Nom complet" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Adresse e-mail" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Votre message" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Envoyer le message</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+
+
+
+
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
